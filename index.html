@@ -6,6 +6,7 @@
   <title>Instituto Florêncio | Harmonização Orofacial e Odontologia — Sorocaba/SP</title>
   <meta name="description" content="Instituto Florêncio — Dr. Matheus Florêncio (CRO/SP 174022). Especialista em Harmonização Facial e Odontologia no Parque Campolim, Sorocaba/SP." />
   <meta name="theme-color" content="#0B192C" />
+  <link rel="canonical" href="https://edvarjflorencio-cmd.github.io/instituto-florencio/" />
 
   <!-- Favicon institucional -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B192C'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23C5A46D' stroke-opacity='0.6' stroke-width='1.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='600' fill='%23DFC79C' letter-spacing='1'%3EIF%3C/text%3E%3C/svg%3E" />
@@ -21,6 +22,36 @@
   <meta name="twitter:title" content="Instituto Florêncio | Harmonização Orofacial e Odontologia" />
   <meta name="twitter:description" content="Dr. Matheus Florêncio (CRO/SP 174022) — Harmonização Facial e Odontologia no Parque Campolim, Sorocaba/SP." />
   <meta name="twitter:image" content="https://edvarjflorencio-cmd.github.io/instituto-florencio/images/hero-dr-matheus.jpg" />
+
+  <!-- Dados Estruturados Locais (SEO Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Instituto Florêncio",
+    "description": "Harmonização Orofacial e Odontologia sob responsabilidade do Dr. Matheus Florêncio (CRO/SP 174022) no Parque Campolim, Sorocaba/SP.",
+    "url": "https://edvarjflorencio-cmd.github.io/instituto-florencio/",
+    "image": "https://edvarjflorencio-cmd.github.io/instituto-florencio/images/hero-dr-matheus.jpg",
+    "logo": "https://edvarjflorencio-cmd.github.io/instituto-florencio/images/logo-instituto-florencio.png",
+    "telephone": "+55-15-98153-7303",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Gisele Constantino, 1451 - Sala 102, Parque Campolim",
+      "addressLocality": "Sorocaba",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "areaServed": "Sorocaba, SP",
+    "founder": {
+      "@type": "Person",
+      "name": "Dr. Matheus Florêncio",
+      "jobTitle": "Cirurgião-Dentista e Especialista em Harmonização Facial (CRO/SP 174022)"
+    },
+    "sameAs": [
+      "https://instagram.com/institutoflorencio"
+    ]
+  }
+  </script>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -147,6 +178,9 @@
     .modal-animate {
       animation: fadeInScale 0.28s ease-out forwards;
     }
+
+    summary::-webkit-details-marker { display: none; }
+    details[open] .faq-chevron { transform: rotate(180deg); }
   </style>
 </head>
 <body class="antialiased selection:bg-champagne-400 selection:text-navy-900">
@@ -162,11 +196,12 @@
         />
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-navy-800">
+      <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-navy-800">
         <a href="#sobre" class="hover:text-champagne-500 transition-colors">Dr. Matheus Florêncio</a>
         <a href="#procedimentos" class="hover:text-champagne-500 transition-colors">Procedimentos</a>
         <a href="#resultados" class="hover:text-champagne-500 transition-colors">Resultados Reais</a>
         <a href="#consultorio" class="hover:text-champagne-500 transition-colors">Consultório</a>
+        <a href="#faq" class="hover:text-champagne-500 transition-colors">Dúvidas</a>
         <a href="#contato" class="hover:text-champagne-500 transition-colors">Localização</a>
       </nav>
 
@@ -210,6 +245,7 @@
       <a href="#procedimentos" onclick="closeMobileMenu()" class="block py-2.5 text-sm font-medium text-navy-900 hover:text-champagne-500 transition-colors border-b border-navy-900/5">Procedimentos</a>
       <a href="#resultados" onclick="closeMobileMenu()" class="block py-2.5 text-sm font-medium text-navy-900 hover:text-champagne-500 transition-colors border-b border-navy-900/5">Resultados Reais</a>
       <a href="#consultorio" onclick="closeMobileMenu()" class="block py-2.5 text-sm font-medium text-navy-900 hover:text-champagne-500 transition-colors border-b border-navy-900/5">Consultório</a>
+      <a href="#faq" onclick="closeMobileMenu()" class="block py-2.5 text-sm font-medium text-navy-900 hover:text-champagne-500 transition-colors border-b border-navy-900/5">Dúvidas Frequentes</a>
       <a href="#contato" onclick="closeMobileMenu()" class="block py-2.5 text-sm font-medium text-navy-900 hover:text-champagne-500 transition-colors border-b border-navy-900/5">Localização</a>
       <a href="https://instagram.com/institutoflorencio" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()" class="flex items-center gap-2 py-2.5 text-sm font-medium text-champagne-500 hover:text-navy-900 transition-colors">
         <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
@@ -362,6 +398,31 @@
     </div>
   </section>
 
+  <!-- MANIFESTO & FILOSOFIA CLÍNICA -->
+  <section class="px-6 lg:px-10 pb-20 max-w-7xl mx-auto">
+    <div class="rounded-3xl bg-navy-900 text-ivory border border-champagne-400/30 px-7 py-10 sm:px-12 sm:py-14 relative overflow-hidden shadow-luxury">
+      <div class="relative flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-12">
+        <div class="w-14 h-14 rounded-full bg-navy-950 border border-champagne-400/50 flex items-center justify-center font-editorial text-xl tracking-wider text-champagne-300 shrink-0" aria-hidden="true">
+          IF
+        </div>
+        <div class="space-y-4">
+          <span class="block text-xs font-semibold tracking-[0.22em] uppercase text-champagne-300">
+            Filosofia Clínica
+          </span>
+          <blockquote class="font-editorial italic text-2xl sm:text-3xl lg:text-4xl leading-snug text-ivory">
+            “‘Natural’ não significa sem procedimento. Significa procedimento bem feito, com escuta e critério anatômico.”
+          </blockquote>
+          <p class="text-sm sm:text-base text-champagne-100/80 leading-relaxed max-w-3xl">
+            Mais do que transformar, o objetivo é valorizar aquilo que você já tem — com calma, atenção, segurança e um olhar que enxerga a individualidade de cada paciente.
+          </p>
+          <p class="text-xs uppercase tracking-[0.2em] text-champagne-300 pt-1">
+            Dr. Matheus Florêncio • CRO/SP 174022
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <div class="gold-hairline max-w-6xl mx-auto"></div>
 
   <!-- GRADE DE PROCEDIMENTOS CLICÁVEL -->
@@ -421,11 +482,51 @@
 
       <button
         type="button"
+        onclick="openProcedureModal('rinomodelacao')"
+        class="card-procedure text-left p-7 rounded-2xl bg-white border border-navy-900/10 flex flex-col justify-between group cursor-pointer"
+      >
+        <div>
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">03 • Perfil & Harmonia Nasal</span>
+          <h3 class="font-editorial text-2xl font-semibold text-navy-900 group-hover:text-champagne-500 transition-colors">
+            Rinomodelação & Perfiloplastia
+          </h3>
+          <p class="text-sm text-navy-800/75 mt-3 leading-relaxed">
+            Alinhamento do dorso nasal, sustentação de ponta e equilíbrio do perfil entre nariz, lábios e mento, sem necessidade de cirurgia.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-navy-900/5 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-navy-900">
+          <span>Ver detalhes & resultado real</span>
+          <span class="text-champagne-500 group-hover:translate-x-1 transition-transform">→</span>
+        </div>
+      </button>
+
+      <button
+        type="button"
+        onclick="openProcedureModal('masculina')"
+        class="card-procedure text-left p-7 rounded-2xl bg-white border border-navy-900/10 flex flex-col justify-between group cursor-pointer"
+      >
+        <div>
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">04 • Estrutura & Definição</span>
+          <h3 class="font-editorial text-2xl font-semibold text-navy-900 group-hover:text-champagne-500 transition-colors">
+            Harmonização Facial Masculina
+          </h3>
+          <p class="text-sm text-navy-800/75 mt-3 leading-relaxed">
+            Protocolos desenhados para a anatomia masculina, com foco em contorno mandibular, projeção de mento e rinomodelação natural.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-navy-900/5 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-navy-900">
+          <span>Ver detalhes & registro real</span>
+          <span class="text-champagne-500 group-hover:translate-x-1 transition-transform">→</span>
+        </div>
+      </button>
+
+      <button
+        type="button"
         onclick="openProcedureModal('botox')"
         class="card-procedure text-left p-7 rounded-2xl bg-white border border-navy-900/10 flex flex-col justify-between group cursor-pointer"
       >
         <div>
-          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">03 • Toxina Botulínica</span>
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">05 • Toxina Botulínica</span>
           <h3 class="font-editorial text-2xl font-semibold text-navy-900 group-hover:text-champagne-500 transition-colors">
             Botox
           </h3>
@@ -445,7 +546,7 @@
         class="card-procedure text-left p-7 rounded-2xl bg-white border border-navy-900/10 flex flex-col justify-between group cursor-pointer"
       >
         <div>
-          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">04 • Odontologia Estética</span>
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">06 • Odontologia Estética</span>
           <h3 class="font-editorial text-2xl font-semibold text-navy-900 group-hover:text-champagne-500 transition-colors">
             Clareamento Dental
           </h3>
@@ -462,18 +563,18 @@
       <button
         type="button"
         onclick="openProcedureModal('avaliacao')"
-        class="card-procedure text-left p-7 rounded-2xl bg-navy-900 text-ivory border border-champagne-400/35 flex flex-col justify-between group cursor-pointer md:col-span-2 lg:col-span-2"
+        class="card-procedure text-left p-7 sm:p-8 rounded-2xl bg-navy-900 text-ivory border border-champagne-400/35 flex flex-col md:flex-row md:items-center md:justify-between gap-6 group cursor-pointer md:col-span-2 lg:col-span-3"
       >
-        <div>
-          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-300 mb-3">05 • Diagnóstico Individual</span>
+        <div class="space-y-2 max-w-3xl">
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-300">Consulta Diagnóstica • Primeiro Passo</span>
           <h3 class="font-editorial text-2xl sm:text-3xl font-medium text-ivory group-hover:text-champagne-300 transition-colors">
             Avaliação Facial Personalizada
           </h3>
-          <p class="text-sm text-champagne-100/80 mt-3 leading-relaxed max-w-2xl">
+          <p class="text-sm text-champagne-100/80 leading-relaxed">
             Consulta diagnóstica minuciosa com análise de proporções faciais, estrutura dentolabial e definição de plano terapêutico sob medida antes de qualquer intervenção.
           </p>
         </div>
-        <div class="mt-6 pt-4 border-t border-champagne-400/20 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-champagne-300">
+        <div class="shrink-0 pt-4 md:pt-0 border-t md:border-t-0 border-champagne-400/20 flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-champagne-300">
           <span>Conhecer etapas da avaliação</span>
           <span class="group-hover:translate-x-1 transition-transform">→</span>
         </div>
@@ -506,10 +607,52 @@
         </a>
       </div>
 
+      <!-- Filtros por Procedimento -->
+      <div class="flex flex-wrap items-center gap-2.5 mb-8" role="group" aria-label="Filtrar resultados por procedimento">
+        <button
+          type="button"
+          data-filter="todos"
+          aria-pressed="true"
+          onclick="filterResults('todos')"
+          class="px-4 py-2 rounded-full text-xs tracking-wide border transition-colors cursor-pointer bg-champagne-400 text-navy-950 border-champagne-400 font-semibold"
+        >
+          Todos
+        </button>
+        <button
+          type="button"
+          data-filter="labios"
+          aria-pressed="false"
+          onclick="filterResults('labios')"
+          class="px-4 py-2 rounded-full text-xs tracking-wide border transition-colors cursor-pointer bg-navy-950/70 text-champagne-200 border-champagne-400/30 hover:border-champagne-300 font-medium"
+        >
+          Lábios
+        </button>
+        <button
+          type="button"
+          data-filter="perfil"
+          aria-pressed="false"
+          onclick="filterResults('perfil')"
+          class="px-4 py-2 rounded-full text-xs tracking-wide border transition-colors cursor-pointer bg-navy-950/70 text-champagne-200 border-champagne-400/30 hover:border-champagne-300 font-medium"
+        >
+          Nariz & Perfil
+        </button>
+        <button
+          type="button"
+          data-filter="mento"
+          aria-pressed="false"
+          onclick="filterResults('mento')"
+          class="px-4 py-2 rounded-full text-xs tracking-wide border transition-colors cursor-pointer bg-navy-950/70 text-champagne-200 border-champagne-400/30 hover:border-champagne-300 font-medium"
+        >
+          Mento
+        </button>
+      </div>
+
       <!-- Grid com 5 Resultados Reais de Alta Nitidez (clicáveis para ampliação) -->
       <div class="flex flex-wrap justify-center gap-6">
         <button
           type="button"
+          data-result-card
+          data-categories="labios"
           onclick="openLightbox('images/resultado-labial-1.jpg', 'Preenchimento Labial — Definição de contorno, hidratação e simetria labial.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
@@ -532,6 +675,8 @@
 
         <button
           type="button"
+          data-result-card
+          data-categories="labios"
           onclick="openLightbox('images/resultado-labial-2.jpg', 'Preenchimento Labial • Naturalidade — Volumização equilibrada, contorno definido e harmonia labial.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
@@ -554,6 +699,8 @@
 
         <button
           type="button"
+          data-result-card
+          data-categories="mento"
           onclick="openLightbox('images/resultado-mento.jpg', 'Preenchimento de Mento — Projeção do terço inferior e definição do contorno mandibular.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
@@ -576,6 +723,8 @@
 
         <button
           type="button"
+          data-result-card
+          data-categories="perfil labios"
           onclick="openLightbox('images/resultado-rinomodelacao.jpg', 'Rinomodelação & Lábios — Alinhamento do dorso nasal e equilíbrio labial em perfil.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
@@ -598,6 +747,8 @@
 
         <button
           type="button"
+          data-result-card
+          data-categories="perfil mento"
           onclick="openLightbox('images/resultado-perfiloplastia.jpg', 'Perfiloplastia — Proporção harmônica entre nariz, lábios e mento.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
@@ -772,6 +923,31 @@
         </div>
       </button>
     </div>
+
+    <!-- Comunidade Instagram -->
+    <div class="mt-12 rounded-2xl bg-navy-900 text-ivory border border-champagne-400/30 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-luxury">
+      <div class="flex items-start sm:items-center gap-4">
+        <div class="w-12 h-12 rounded-full bg-navy-950 border border-champagne-400/50 flex items-center justify-center font-editorial text-lg tracking-wider text-champagne-300 shrink-0" aria-hidden="true">
+          IF
+        </div>
+        <div class="space-y-1">
+          <span class="block text-xs font-semibold uppercase tracking-[0.2em] text-champagne-300">@institutoflorencio • +6,4 mil seguidores</span>
+          <h3 class="font-editorial text-2xl sm:text-3xl font-medium text-ivory">Acompanhe casos reais e bastidores no Instagram</h3>
+          <p class="text-xs sm:text-sm text-champagne-100/75 max-w-2xl">
+            Conteúdos diários sobre harmonização natural, odontologia estética e a rotina clínica do Dr. Matheus Florêncio em Sorocaba.
+          </p>
+        </div>
+      </div>
+      <a
+        href="https://instagram.com/institutoflorencio"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="shrink-0 inline-flex items-center gap-2.5 bg-champagne-400 hover:bg-champagne-300 text-navy-950 font-semibold px-6 py-3.5 rounded-full text-xs md:text-sm tracking-wide transition-colors"
+      >
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        <span>Seguir @institutoflorencio</span>
+      </a>
+    </div>
   </section>
 
   <div class="gold-hairline max-w-6xl mx-auto"></div>
@@ -811,6 +987,129 @@
           Consultório localizado na Av. Gisele Constantino, 1451, Parque Campolim - Sala 102, em Sorocaba/SP, com agendamento via WhatsApp.
         </p>
       </div>
+    </div>
+
+    <!-- Jornada do Paciente -->
+    <div class="mt-14 pt-12 border-t border-navy-900/10">
+      <div class="mb-8">
+        <span class="text-xs font-semibold tracking-[0.22em] uppercase text-champagne-500">Jornada do Paciente</span>
+        <h3 class="font-editorial text-2xl sm:text-3xl font-medium text-navy-900 mt-1.5">Como funciona o seu atendimento</h3>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="p-6 rounded-2xl bg-white border border-navy-900/10 shadow-sm space-y-2.5">
+          <span class="inline-block font-editorial text-2xl font-semibold text-champagne-500">01</span>
+          <h4 class="font-editorial text-xl font-semibold text-navy-900">Avaliação Personalizada</h4>
+          <p class="text-xs sm:text-sm text-navy-800/75 leading-relaxed">
+            Escuta atenta das suas queixas e análise anatômica presencial da face e do sorriso.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-navy-900/10 shadow-sm space-y-2.5">
+          <span class="inline-block font-editorial text-2xl font-semibold text-champagne-500">02</span>
+          <h4 class="font-editorial text-xl font-semibold text-navy-900">Planejamento Sob Medida</h4>
+          <p class="text-xs sm:text-sm text-navy-800/75 leading-relaxed">
+            Definição ética do protocolo ideal respeitando suas proporções individuais e identidade.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-navy-900/10 shadow-sm space-y-2.5">
+          <span class="inline-block font-editorial text-2xl font-semibold text-champagne-500">03</span>
+          <h4 class="font-editorial text-xl font-semibold text-navy-900">Execução com Conforto</h4>
+          <p class="text-xs sm:text-sm text-navy-800/75 leading-relaxed">
+            Procedimento conduzido com calma, protocolos de conforto e rigor técnico em cada etapa.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white border border-navy-900/10 shadow-sm space-y-2.5">
+          <span class="inline-block font-editorial text-2xl font-semibold text-champagne-500">04</span>
+          <h4 class="font-editorial text-xl font-semibold text-navy-900">Acompanhamento Clínico</h4>
+          <p class="text-xs sm:text-sm text-navy-800/75 leading-relaxed">
+            Orientações pós-atendimento e acompanhamento próximo para garantir evolução segura.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-hairline max-w-6xl mx-auto"></div>
+
+  <!-- PERGUNTAS FREQUENTES (FAQ) -->
+  <section id="faq" class="py-20 lg:py-24 px-6 lg:px-10 max-w-4xl mx-auto">
+    <div class="text-center space-y-3 mb-12">
+      <span class="text-xs font-semibold tracking-[0.22em] uppercase text-champagne-500">
+        Dúvidas Frequentes
+      </span>
+      <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-navy-900">
+        Perguntas sobre os atendimentos
+      </h2>
+      <p class="text-sm md:text-base text-navy-800/75 max-w-2xl mx-auto">
+        Transparência e orientação clara antes da sua consulta presencial no Parque Campolim.
+      </p>
+    </div>
+
+    <div class="space-y-4">
+      <details class="group rounded-2xl bg-white border border-navy-900/10 open:border-champagne-400/60 shadow-sm transition-colors">
+        <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer list-none font-editorial text-xl font-semibold text-navy-900">
+          <span>Os resultados da harmonização ficam naturais ou artificiais?</span>
+          <svg class="faq-chevron w-5 h-5 shrink-0 text-champagne-500 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-sm text-navy-800/80 leading-relaxed border-t border-navy-900/5 pt-4">
+          A conduta do Dr. Matheus Florêncio prioriza naturalidade e critério anatômico. O foco não é transformar ou padronizar traços, mas valorizar o que você já tem, corrigindo assimetrias e equilibrando proporções com doses seguras e planejamento individualizado.
+        </div>
+      </details>
+
+      <details class="group rounded-2xl bg-white border border-navy-900/10 open:border-champagne-400/60 shadow-sm transition-colors">
+        <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer list-none font-editorial text-xl font-semibold text-navy-900">
+          <span>Os procedimentos de harmonização orofacial doem?</span>
+          <svg class="faq-chevron w-5 h-5 shrink-0 text-champagne-500 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-sm text-navy-800/80 leading-relaxed border-t border-navy-900/5 pt-4">
+          São utilizados protocolos de conforto adequados a cada região — como anestésicos tópicos ou locais — aliados a técnica delicada e ritmo tranquilo de atendimento para proporcionar uma experiência segura e confortável.
+        </div>
+      </details>
+
+      <details class="group rounded-2xl bg-white border border-navy-900/10 open:border-champagne-400/60 shadow-sm transition-colors">
+        <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer list-none font-editorial text-xl font-semibold text-navy-900">
+          <span>Quanto tempo duram os resultados de preenchimento, rinomodelação e botox?</span>
+          <svg class="faq-chevron w-5 h-5 shrink-0 text-champagne-500 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-sm text-navy-800/80 leading-relaxed border-t border-navy-900/5 pt-4">
+          A durabilidade varia conforme o protocolo, o material indicado, a região tratada e o metabolismo de cada organismo. Em geral, aplicações com toxina botulínica têm duração em meses, enquanto protocolos com ácido hialurônico costumam durar por um período maior — detalhes explicados com transparência na avaliação.
+        </div>
+      </details>
+
+      <details class="group rounded-2xl bg-white border border-navy-900/10 open:border-champagne-400/60 shadow-sm transition-colors">
+        <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer list-none font-editorial text-xl font-semibold text-navy-900">
+          <span>O Instituto realiza Harmonização Facial Masculina?</span>
+          <svg class="faq-chevron w-5 h-5 shrink-0 text-champagne-500 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-sm text-navy-800/80 leading-relaxed border-t border-navy-900/5 pt-4">
+          Sim. Os protocolos para o público masculino respeitam as características e ângulos próprios da face masculina — como contorno mandibular, projeção de mento, rinomodelação e perfiloplastia — garantindo firmeza e naturalidade sem feminilizar traços.
+        </div>
+      </details>
+
+      <details class="group rounded-2xl bg-white border border-navy-900/10 open:border-champagne-400/60 shadow-sm transition-colors">
+        <summary class="flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer list-none font-editorial text-xl font-semibold text-navy-900">
+          <span>Como funciona a Avaliação Facial Personalizada e o agendamento?</span>
+          <svg class="faq-chevron w-5 h-5 shrink-0 text-champagne-500 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-sm text-navy-800/80 leading-relaxed border-t border-navy-900/5 pt-4">
+          O atendimento é realizado com horário agendado na Av. Gisele Constantino, 1451, Parque Campolim - Sala 102, em Sorocaba/SP. Você pode solicitar disponibilidade diretamente pelo WhatsApp (+55 15 98153-7303). Na consulta diagnóstica, avaliamos suas proporções faciais e estruturamos seu plano sob medida.
+        </div>
+      </details>
+    </div>
+
+    <div class="mt-10 text-center">
+      <a
+        href="https://wa.me/5515981537303?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20e%20gostaria%20de%20conversar%20com%20a%20equipe%20do%20Instituto%20Flor%C3%AAncio."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-navy-900 hover:text-champagne-500 transition-colors"
+      >
+        <span>Ainda tem alguma dúvida específica? Falar com a equipe no WhatsApp</span>
+        <span aria-hidden="true">→</span>
+      </a>
     </div>
   </section>
 
@@ -976,6 +1275,11 @@
           <div id="modalTextColumn" class="space-y-4">
             <p id="modalDescription" class="text-sm md:text-base text-navy-800/85 leading-relaxed"></p>
 
+            <div id="modalBenefitsWrapper" class="hidden space-y-2">
+              <p class="text-xs font-semibold uppercase tracking-wider text-champagne-500">Principais benefícios</p>
+              <ul id="modalBenefits" class="grid sm:grid-cols-2 gap-2 text-xs text-navy-800"></ul>
+            </div>
+
             <div class="bg-champagne-100/70 border border-champagne-400/25 rounded-xl p-4 text-xs text-navy-800 space-y-1">
               <p class="font-semibold text-navy-900">Conduta Clínica:</p>
               <p id="modalFocus"></p>
@@ -1028,10 +1332,27 @@
     </div>
   </div>
 
+  <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
+  <a
+    href="https://wa.me/5515981537303?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Instituto%20Flor%C3%AAncio%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Agendar avaliação pelo WhatsApp"
+    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 bg-navy-900 hover:bg-navy-800 text-ivory pl-3.5 pr-3.5 sm:pr-5 py-3.5 rounded-full border border-champagne-400/50 hover:border-champagne-300 shadow-luxury transition-all duration-300"
+  >
+    <span class="relative flex items-center justify-center">
+      <svg class="w-5 h-5 shrink-0 text-champagne-300 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2C6.494 2 2 6.494 2 12.031c0 1.77.463 3.497 1.341 5.019L2 22l5.084-1.333A9.978 9.978 0 0 0 12.031 22c5.537 0 10.031-4.494 10.031-10.031S17.568 2 12.031 2zm5.839 14.184c-.244.688-1.425 1.315-1.988 1.399-.509.076-1.153.107-1.861-.118-.43-.136-.982-.318-1.686-.622-2.965-1.281-4.901-4.267-5.049-4.464-.148-.198-1.207-1.605-1.207-3.06 0-1.454.764-2.171 1.035-2.467.271-.296.591-.37.788-.37.197 0 .394.002.567.01.182.009.426-.069.666.508.246.592.838 2.047.912 2.195.074.148.123.321.024.518-.098.198-.148.321-.296.494-.148.173-.311.386-.444.518-.148.148-.302.308-.13.604.173.296.766 1.263 1.644 2.047 1.13 1.008 2.083 1.32 2.379 1.468.296.148.469.123.641-.074.173-.198.739-.863.937-1.159.198-.296.395-.247.666-.148.271.098 1.725.814 2.021.962.296.148.493.222.567.345.074.124.074.715-.17 1.403z"/></svg>
+      <span class="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400"></span>
+    </span>
+    <span class="hidden sm:inline text-xs font-semibold tracking-wide text-champagne-200">Agendar</span>
+  </a>
+
   <script>
     const MODAL_IMAGES = {
       hof: "images/resultado-perfiloplastia.jpg",
       labial: "images/resultado-labial-1.jpg",
+      rinomodelacao: "images/resultado-rinomodelacao.jpg",
+      masculina: "images/atendimento-harmonizacao-masculina.jpg",
       botox: "images/atendimento-procedimento-precisao.jpg",
       clareamento: "images/consultorio-ambiente-produtos.jpg",
       avaliacao: "images/modal-avaliacao.jpg"
@@ -1042,6 +1363,12 @@
         tag: "01 • Harmonização Facial",
         title: "Harmonização Orofacial (HOF)",
         description: "Abordagem clínica integrada que avalia estrutura óssea, compartimentos de gordura, tônus muscular e relação dentolabial (incluindo perfiloplastia, rinomodelação e mento) para promover simetria, sustentação e rejuvenescimento facial.",
+        benefits: [
+          "Equilíbrio entre os terços faciais",
+          "Sustentação e contorno definidos",
+          "Correção sutil de assimetrias",
+          "Naturalidade sem exageros"
+        ],
         focus: "Planejamento individualizado conduzido pelo Dr. Matheus Florêncio após diagnóstico anatômico presencial.",
         imageKey: "hof",
         imageCaption: "Resultado clínico real (Perfiloplastia) — Dr. Matheus Florêncio",
@@ -1051,33 +1378,87 @@
         tag: "02 • Contorno & Volume",
         title: "Preenchimento Labial",
         description: "Procedimento voltado ao refinamento do contorno labial, definição do arco do cupido, correção de assimetrias, hidratação e ganho de volume equilibrado em harmonia com o sorriso e o perfil facial.",
+        benefits: [
+          "Mais volume e definição",
+          "Contorno labial harmonioso",
+          "Hidratação e viço",
+          "Resultado natural e proporcional"
+        ],
         focus: "Técnica personalizada com foco em naturalidade, maciez tecidual e proporção estética.",
         imageKey: "labial",
         imageCaption: "Resultado clínico real (Preenchimento Labial) — Dr. Matheus Florêncio",
         whatsappText: "Olá, gostaria de agendar uma avaliação para Preenchimento Labial no Instituto Florêncio."
       },
+      rinomodelacao: {
+        tag: "03 • Perfil & Harmonia Nasal",
+        title: "Rinomodelação & Perfiloplastia",
+        description: "Protocolo não cirúrgico para suavizar a giba do dorso nasal, elevar e sustentar a ponta e alinhar a relação entre nariz, lábios e mento, valorizando o perfil com precisão anatômica.",
+        benefits: [
+          "Alinhamento visual do dorso nasal",
+          "Proporção entre nariz, lábios e mento",
+          "Procedimento sem cirurgia",
+          "Retorno rápido à rotina"
+        ],
+        focus: "Avaliação minuciosa da anatomia nasal e vascularização para execução segura e harmônica.",
+        imageKey: "rinomodelacao",
+        imageCaption: "Resultado clínico real (Rinomodelação & Lábios) — Dr. Matheus Florêncio",
+        whatsappText: "Olá, gostaria de saber mais sobre Rinomodelação e Perfiloplastia no Instituto Florêncio."
+      },
+      masculina: {
+        tag: "04 • Estrutura & Definição",
+        title: "Harmonização Facial Masculina",
+        description: "Planejamento facial desenvolvido especificamente para valorizar os traços e ângulos masculinos, trabalhando definição mandibular, projeção de mento e alinhamento nasal com discrição.",
+        benefits: [
+          "Definição do contorno mandibular",
+          "Projeção equilibrada do mento",
+          "Preservação dos traços masculinos",
+          "Aparência descansada e natural"
+        ],
+        focus: "Respeito à estrutura óssea masculina para reforçar firmeza sem perder a identidade facial.",
+        imageKey: "masculina",
+        imageCaption: "Avaliação e planejamento de contorno mandibular masculino — Dr. Matheus Florêncio",
+        whatsappText: "Olá, gostaria de agendar uma avaliação para Harmonização Facial Masculina no Instituto Florêncio."
+      },
       botox: {
-        tag: "03 • Toxina Botulínica",
+        tag: "05 • Toxina Botulínica",
         title: "Botox",
         description: "Aplicação estratégica de toxina botulínica para suavização e prevenção de rugas dinâmicas (testa, glabela e região periocular), preservando a expressão natural e o conforto muscular.",
+        benefits: [
+          "Suavização de rugas dinâmicas",
+          "Prevenção de marcas de expressão",
+          "Expressão leve e natural",
+          "Mapeamento muscular individual"
+        ],
         focus: "Mapeamento individual da força muscular facial para dosagem precisa.",
         imageKey: "botox",
         imageCaption: "Aplicação precisa com planejamento muscular individualizado — Dr. Matheus Florêncio",
         whatsappText: "Olá, gostaria de agendar uma avaliação para Botox no Instituto Florêncio."
       },
       clareamento: {
-        tag: "04 • Odontologia Estética",
+        tag: "06 • Odontologia Estética",
         title: "Clareamento Dental",
         description: "Tratamento odontológico supervisionado para remoção de pigmentações e recuperação da luminosidade natural dos dentes, integrando estética do sorriso à harmonização da face.",
+        benefits: [
+          "Recuperação da luminosidade natural",
+          "Remoção segura de pigmentações",
+          "Controle prévio de sensibilidade",
+          "Integração com a estética facial"
+        ],
         focus: "Avaliação prévia da saúde dental e gengival para protocolo seguro.",
         imageKey: "clareamento",
         imageCaption: "Protocolos supervisionados em consultório — Instituto Florêncio",
         whatsappText: "Olá, gostaria de informações sobre Clareamento Dental no Instituto Florêncio."
       },
       avaliacao: {
-        tag: "05 • Consulta Diagnóstica",
+        tag: "Consulta Diagnóstica",
         title: "Avaliação Facial Personalizada",
         description: "Etapa inicial indispensável no Instituto Florêncio. Consiste na análise detalhada das proporções faciais, dinâmica muscular, saúde bucal e expectativas do paciente para estruturar um plano de tratamento ético e assertivo.",
+        benefits: [
+          "Análise presencial das proporções",
+          "Diagnóstico entre face e sorriso",
+          "Plano ético e sob medida",
+          "Orientações claras sobre etapas"
+        ],
         focus: "Atendimento na Av. Gisele Constantino, 1451, Parque Campolim - Sala 102, Sorocaba/SP.",
         imageKey: "avaliacao",
         imageCaption: "Avaliação facial individualizada em consultório — Instituto Florêncio",
@@ -1095,6 +1476,28 @@
       document.getElementById("modalFocus").textContent = data.focus;
       document.getElementById("modalWhatsappBtn").href =
         "https://wa.me/5515981537303?text=" + encodeURIComponent(data.whatsappText);
+
+      const benefitsWrapper = document.getElementById("modalBenefitsWrapper");
+      const benefitsList = document.getElementById("modalBenefits");
+      benefitsList.textContent = "";
+      if (Array.isArray(data.benefits) && data.benefits.length > 0) {
+        data.benefits.forEach((item) => {
+          const li = document.createElement("li");
+          li.className = "flex items-start gap-2 bg-white border border-navy-900/10 rounded-lg px-3 py-2";
+          const check = document.createElement("span");
+          check.className = "text-champagne-500 font-semibold shrink-0";
+          check.setAttribute("aria-hidden", "true");
+          check.textContent = "✓";
+          const text = document.createElement("span");
+          text.textContent = item;
+          li.appendChild(check);
+          li.appendChild(text);
+          benefitsList.appendChild(li);
+        });
+        benefitsWrapper.classList.remove("hidden");
+      } else {
+        benefitsWrapper.classList.add("hidden");
+      }
 
       const modalCard = document.getElementById("modalCard");
       const modalLayout = document.getElementById("modalLayout");
@@ -1146,6 +1549,30 @@
       box.classList.add("hidden");
       box.classList.remove("flex");
       document.body.style.overflow = "";
+    }
+
+    function filterResults(category) {
+      const cards = document.querySelectorAll("[data-result-card]");
+      cards.forEach((card) => {
+        const categories = (card.getAttribute("data-categories") || "").split(/\s+/);
+        const shouldShow = category === "todos" || categories.includes(category);
+        card.classList.toggle("hidden", !shouldShow);
+      });
+
+      const buttons = document.querySelectorAll("[data-filter]");
+      buttons.forEach((btn) => {
+        const isActive = btn.getAttribute("data-filter") === category;
+        btn.setAttribute("aria-pressed", String(isActive));
+        btn.classList.toggle("bg-champagne-400", isActive);
+        btn.classList.toggle("text-navy-950", isActive);
+        btn.classList.toggle("border-champagne-400", isActive);
+        btn.classList.toggle("font-semibold", isActive);
+        btn.classList.toggle("bg-navy-950/70", !isActive);
+        btn.classList.toggle("text-champagne-200", !isActive);
+        btn.classList.toggle("border-champagne-400/30", !isActive);
+        btn.classList.toggle("hover:border-champagne-300", !isActive);
+        btn.classList.toggle("font-medium", !isActive);
+      });
     }
 
     document.addEventListener("keydown", (e) => {
