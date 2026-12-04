@@ -515,7 +515,7 @@
           </p>
         </div>
         <div class="mt-6 pt-4 border-t border-navy-900/5 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-navy-900">
-          <span>Ver detalhes & registro real</span>
+          <span>Ver detalhes & resultado real</span>
           <span class="text-champagne-500 group-hover:translate-x-1 transition-transform">→</span>
         </div>
       </button>
@@ -645,9 +645,18 @@
         >
           Mento
         </button>
+        <button
+          type="button"
+          data-filter="masculina"
+          aria-pressed="false"
+          onclick="filterResults('masculina')"
+          class="px-4 py-2 rounded-full text-xs tracking-wide border transition-colors cursor-pointer bg-navy-950/70 text-champagne-200 border-champagne-400/30 hover:border-champagne-300 font-medium"
+        >
+          Masculina
+        </button>
       </div>
 
-      <!-- Grid com 5 Resultados Reais de Alta Nitidez (clicáveis para ampliação) -->
+      <!-- Grid com 6 Resultados Reais de Alta Nitidez (clicáveis para ampliação) -->
       <div class="flex flex-wrap justify-center gap-6">
         <button
           type="button"
@@ -766,6 +775,30 @@
             <span class="text-[11px] uppercase tracking-widest text-champagne-300">Harmonização Orofacial</span>
             <h3 class="font-editorial text-xl font-medium text-ivory mt-0.5">Perfiloplastia</h3>
             <p class="text-xs text-champagne-100/70 mt-1">Proporção harmônica entre nariz, lábios e mento.</p>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-result-card
+          data-categories="masculina perfil"
+          onclick="openLightbox('images/resultado-rinomodelacao-masculina.jpg', 'Rinomodelação Masculina — Harmonização do perfil nasal e definição facial com naturalidade.')"
+          class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
+        >
+          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+            <img loading="lazy" decoding="async"
+              src="images/resultado-rinomodelacao-masculina.jpg"
+              alt="Antes e depois Rinomodelação Masculina — Instituto Florêncio"
+              class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+            />
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
+              Ampliar
+            </span>
+          </div>
+          <div class="p-4 border-t border-champagne-400/15 w-full">
+            <span class="text-[11px] uppercase tracking-widest text-champagne-300">Harmonização Masculina</span>
+            <h3 class="font-editorial text-xl font-medium text-ivory mt-0.5">Rinomodelação Masculina</h3>
+            <p class="text-xs text-champagne-100/70 mt-1">Alinhamento do perfil nasal e definição facial preservando a identidade masculina.</p>
           </div>
         </button>
       </div>
@@ -1352,7 +1385,7 @@
       hof: "images/resultado-perfiloplastia.jpg",
       labial: "images/resultado-labial-1.jpg",
       rinomodelacao: "images/resultado-rinomodelacao.jpg",
-      masculina: "images/atendimento-harmonizacao-masculina.jpg",
+      masculina: "images/resultado-rinomodelacao-masculina.jpg",
       botox: "images/atendimento-procedimento-precisao.jpg",
       clareamento: "images/consultorio-ambiente-produtos.jpg",
       avaliacao: "images/modal-avaliacao.jpg"
@@ -1416,7 +1449,7 @@
         ],
         focus: "Respeito à estrutura óssea masculina para reforçar firmeza sem perder a identidade facial.",
         imageKey: "masculina",
-        imageCaption: "Avaliação e planejamento de contorno mandibular masculino — Dr. Matheus Florêncio",
+        imageCaption: "Resultado clínico real (Rinomodelação Masculina) — Dr. Matheus Florêncio",
         whatsappText: "Olá, gostaria de agendar uma avaliação para Harmonização Facial Masculina no Instituto Florêncio."
       },
       botox: {
