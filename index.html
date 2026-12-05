@@ -342,7 +342,7 @@
         <div class="grid grid-cols-12 gap-4 items-end">
           <div class="col-span-7 rounded-2xl overflow-hidden shadow-luxury border border-navy-900/10 bg-navy-900">
             <img loading="lazy" decoding="async"
-              src="images/sobre-retrato.jpg"
+              src="images/sobre-retrato-institucional.jpg"
               alt="Dr. Matheus Florêncio — Especialista em Harmonização Facial"
               class="w-full h-[430px] object-cover object-top"
             />
@@ -393,6 +393,21 @@
             <p class="font-editorial text-xl font-semibold text-navy-900 mt-1">Harmonização Facial</p>
             <p class="text-sm text-navy-700 mt-1">Com formação complementar em Biomedicina</p>
           </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-1">
+          <span class="px-3.5 py-1.5 rounded-full bg-champagne-100 border border-champagne-400/35 text-xs font-medium text-navy-900">
+            Especialização HOF • Facial Academy
+          </span>
+          <span class="px-3.5 py-1.5 rounded-full bg-champagne-100 border border-champagne-400/35 text-xs font-medium text-navy-900">
+            Atualização CIOSP &amp; Facial Experience
+          </span>
+          <span class="px-3.5 py-1.5 rounded-full bg-champagne-100 border border-champagne-400/35 text-xs font-medium text-navy-900">
+            Credenciado SouSmile
+          </span>
+          <span class="px-3.5 py-1.5 rounded-full bg-champagne-100 border border-champagne-400/35 text-xs font-medium text-navy-900">
+            Convênio Unimed (consulte cobertura)
+          </span>
         </div>
       </div>
     </div>
@@ -542,16 +557,76 @@
 
       <button
         type="button"
+        onclick="openProcedureModal('bioestimulador')"
+        class="card-procedure text-left p-7 rounded-2xl bg-white border border-navy-900/10 flex flex-col justify-between group cursor-pointer"
+      >
+        <div>
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">06 • Firmeza &amp; Colágeno</span>
+          <h3 class="font-editorial text-2xl font-semibold text-navy-900 group-hover:text-champagne-500 transition-colors">
+            Bioestimuladores de Colágeno
+          </h3>
+          <p class="text-sm text-navy-800/75 mt-3 leading-relaxed">
+            Estímulo biológico progressivo de colágeno para melhora da firmeza dérmica, elasticidade e sustentação natural da face.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-navy-900/5 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-navy-900">
+          <span>Ver detalhes do protocolo</span>
+          <span class="text-champagne-500 group-hover:translate-x-1 transition-transform">→</span>
+        </div>
+      </button>
+
+      <button
+        type="button"
         onclick="openProcedureModal('clareamento')"
         class="card-procedure text-left p-7 rounded-2xl bg-white border border-navy-900/10 flex flex-col justify-between group cursor-pointer"
       >
         <div>
-          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">06 • Odontologia Estética</span>
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">07 • Odontologia Estética</span>
           <h3 class="font-editorial text-2xl font-semibold text-navy-900 group-hover:text-champagne-500 transition-colors">
             Clareamento Dental
           </h3>
           <p class="text-sm text-navy-800/75 mt-3 leading-relaxed">
             Protocolo odontológico supervisionado para revitalização da luminosidade do sorriso com controle de sensibilidade.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-navy-900/5 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-navy-900">
+          <span>Ver detalhes &amp; resultado real</span>
+          <span class="text-champagne-500 group-hover:translate-x-1 transition-transform">→</span>
+        </div>
+      </button>
+
+      <button
+        type="button"
+        onclick="openProcedureModal('alinhadores')"
+        class="card-procedure text-left p-7 rounded-2xl bg-white border border-navy-900/10 flex flex-col justify-between group cursor-pointer"
+      >
+        <div>
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">08 • Ortodontia Estética</span>
+          <h3 class="font-editorial text-2xl font-semibold text-navy-900 group-hover:text-champagne-500 transition-colors">
+            Alinhadores Invisíveis (SouSmile)
+          </h3>
+          <p class="text-sm text-navy-800/75 mt-3 leading-relaxed">
+            Planejamento ortodôntico discreto, removível e confortável para alinhar o sorriso em harmonia com a estética facial.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-navy-900/5 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-navy-900">
+          <span>Ver detalhes do protocolo</span>
+          <span class="text-champagne-500 group-hover:translate-x-1 transition-transform">→</span>
+        </div>
+      </button>
+
+      <button
+        type="button"
+        onclick="openProcedureModal('odontologia')"
+        class="card-procedure text-left p-7 rounded-2xl bg-white border border-navy-900/10 flex flex-col justify-between group cursor-pointer"
+      >
+        <div>
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-champagne-500 mb-3">09 • Odontologia Clínica</span>
+          <h3 class="font-editorial text-2xl font-semibold text-navy-900 group-hover:text-champagne-500 transition-colors">
+            Cirurgia &amp; Profilaxia Dental
+          </h3>
+          <p class="text-sm text-navy-800/75 mt-3 leading-relaxed">
+            Atendimento odontológico completo, incluindo prevenção, profilaxia, extração de siso e cuidados de saúde bucal.
           </p>
         </div>
         <div class="mt-6 pt-4 border-t border-navy-900/5 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-navy-900">
@@ -654,9 +729,18 @@
         >
           Masculina
         </button>
+        <button
+          type="button"
+          data-filter="clareamento"
+          aria-pressed="false"
+          onclick="filterResults('clareamento')"
+          class="px-4 py-2 rounded-full text-xs tracking-wide border transition-colors cursor-pointer bg-navy-950/70 text-champagne-200 border-champagne-400/30 hover:border-champagne-300 font-medium"
+        >
+          Clareamento
+        </button>
       </div>
 
-      <!-- Grid com 6 Resultados Reais de Alta Nitidez (clicáveis para ampliação) -->
+      <!-- Grid com 9 Resultados Reais de Alta Nitidez (clicáveis para ampliação) -->
       <div class="flex flex-wrap justify-center gap-6">
         <button
           type="button"
@@ -801,6 +885,134 @@
             <p class="text-xs text-champagne-100/70 mt-1">Alinhamento do perfil nasal e definição facial preservando a identidade masculina.</p>
           </div>
         </button>
+
+        <button
+          type="button"
+          data-result-card
+          data-categories="labios perfil"
+          onclick="openLightbox('images/resultado-hof-completo.jpg', 'Sustentação Facial &amp; Lábios — Protocolo combinado de sustentação facial, preenchimento labial e toxina botulínica.')"
+          class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
+        >
+          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+            <img loading="lazy" decoding="async"
+              src="images/resultado-hof-completo.jpg"
+              alt="Antes e depois Sustentação Facial e Preenchimento Labial — Instituto Florêncio"
+              class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+            />
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
+              Ampliar
+            </span>
+          </div>
+          <div class="p-4 border-t border-champagne-400/15 w-full">
+            <span class="text-[11px] uppercase tracking-widest text-champagne-300">Harmonização Integrada</span>
+            <h3 class="font-editorial text-xl font-medium text-ivory mt-0.5">Sustentação Facial &amp; Lábios</h3>
+            <p class="text-xs text-champagne-100/70 mt-1">Protocolo combinado de sustentação, preenchimento labial e toxina botulínica.</p>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-result-card
+          data-categories="clareamento"
+          onclick="openLightbox('images/resultado-clareamento-escala.jpg', 'Clareamento Dental — Evolução comprovada em escala de cor (Antes → A1 → B1) com controle de sensibilidade.')"
+          class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
+        >
+          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+            <img loading="lazy" decoding="async"
+              src="images/resultado-clareamento-escala.jpg"
+              alt="Antes e depois Clareamento Dental com escala de cor A1 e B1 — Instituto Florêncio"
+              class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+            />
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
+              Ampliar
+            </span>
+          </div>
+          <div class="p-4 border-t border-champagne-400/15 w-full">
+            <span class="text-[11px] uppercase tracking-widest text-champagne-300">Odontologia Estética</span>
+            <h3 class="font-editorial text-xl font-medium text-ivory mt-0.5">Clareamento • Evolução A1 → B1</h3>
+            <p class="text-xs text-champagne-100/70 mt-1">Progressão clínica em escala de cor com conforto e controle de sensibilidade.</p>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-result-card
+          data-categories="clareamento"
+          onclick="openLightbox('images/resultado-clareamento-antes-depois.jpg', 'Clareamento Dental — Recuperação da luminosidade natural do sorriso sob supervisão clínica.')"
+          class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
+        >
+          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+            <img loading="lazy" decoding="async"
+              src="images/resultado-clareamento-antes-depois.jpg"
+              alt="Antes e depois Clareamento Dental — Instituto Florêncio"
+              class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+            />
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
+              Ampliar
+            </span>
+          </div>
+          <div class="p-4 border-t border-champagne-400/15 w-full">
+            <span class="text-[11px] uppercase tracking-widest text-champagne-300">Antes &amp; Depois</span>
+            <h3 class="font-editorial text-xl font-medium text-ivory mt-0.5">Clareamento Dental</h3>
+            <p class="text-xs text-champagne-100/70 mt-1">Recuperação da luminosidade natural do sorriso sob supervisão clínica.</p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS DE PACIENTES -->
+  <section id="depoimentos" class="py-16 lg:py-20 px-6 lg:px-10 max-w-7xl mx-auto border-b border-champagne-400/20">
+    <div class="max-w-3xl mx-auto text-center space-y-3 mb-12">
+      <span class="text-xs font-semibold tracking-[0.22em] uppercase text-champagne-500">
+        Experiência dos Pacientes
+      </span>
+      <h2 class="font-editorial text-3xl sm:text-4xl font-medium text-navy-900">
+        Conforto e cuidado reconhecidos na prática
+      </h2>
+      <p class="text-sm md:text-base text-navy-800/75">
+        Relatos reais de acompanhamento pós-atendimento compartilhados no destaque <strong class="font-medium text-navy-900">Pacientes</strong> do Instagram @institutoflorencio.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-7 rounded-2xl bg-white border border-navy-900/10 shadow-sm flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <span class="text-champagne-500 text-xs tracking-widest" aria-hidden="true">★★★★★</span>
+          <p class="font-editorial italic text-2xl text-navy-900 leading-snug">
+            “Foi super tranquilo, tive zero sensibilidade.”
+          </p>
+        </div>
+        <div class="pt-4 border-t border-navy-900/5">
+          <p class="text-sm font-semibold text-navy-900">Pietra V.</p>
+          <p class="text-xs text-navy-700">Clareamento Dental</p>
+        </div>
+      </div>
+
+      <div class="p-7 rounded-2xl bg-white border border-navy-900/10 shadow-sm flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <span class="text-champagne-500 text-xs tracking-widest" aria-hidden="true">★★★★★</span>
+          <p class="font-editorial italic text-2xl text-navy-900 leading-snug">
+            “Ficou muito diferente e não tive sensibilidade alguma. Resultado incrível!”
+          </p>
+        </div>
+        <div class="pt-4 border-t border-navy-900/5">
+          <p class="text-sm font-semibold text-navy-900">Pedro V.</p>
+          <p class="text-xs text-navy-700">Clareamento Dental</p>
+        </div>
+      </div>
+
+      <div class="p-7 rounded-2xl bg-white border border-navy-900/10 shadow-sm flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <span class="text-champagne-500 text-xs tracking-widest" aria-hidden="true">★★★★★</span>
+          <p class="font-editorial italic text-2xl text-navy-900 leading-snug">
+            “Tudo bem e tranquilo, não senti sensibilidade.”
+          </p>
+        </div>
+        <div class="pt-4 border-t border-navy-900/5">
+          <p class="text-sm font-semibold text-navy-900">Tassiana</p>
+          <p class="text-xs text-navy-700">Clareamento Dental</p>
+        </div>
       </div>
     </div>
   </section>
@@ -890,69 +1102,69 @@
 
       <button
         type="button"
-        onclick="openLightbox('images/atendimento-consultorio-janela.jpg', 'Atendimento integrado em consultório — Parque Campolim, Sorocaba/SP')"
+        onclick="openLightbox('images/consultorio-avaliacao-bordo.jpg', 'Escuta ativa e marcação facial personalizada — Dr. Matheus Florêncio')"
         class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
       >
         <div class="relative w-full h-72 overflow-hidden bg-navy-900">
           <img loading="lazy" decoding="async"
-            src="images/atendimento-consultorio-janela.jpg"
-            alt="Atendimento clínico na sala do Instituto Florêncio no Parque Campolim"
+            src="images/consultorio-avaliacao-bordo.jpg"
+            alt="Dr. Matheus Florêncio realizando marcação facial individualizada com vista panorâmica"
+            class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+          />
+        </div>
+        <div class="p-3.5 border-t border-navy-900/5">
+          <p class="text-xs font-medium text-navy-900 leading-snug">Escuta ativa e marcação facial personalizada</p>
+        </div>
+      </button>
+
+      <button
+        type="button"
+        onclick="openLightbox('images/consultorio-sala-ampla.jpg', 'Estrutura clínica moderna no Parque Campolim, Sorocaba/SP')"
+        class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
+      >
+        <div class="relative w-full h-72 overflow-hidden bg-navy-900">
+          <img loading="lazy" decoding="async"
+            src="images/consultorio-sala-ampla.jpg"
+            alt="Sala clínica equipada do Instituto Florêncio no Parque Campolim"
             class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
           />
         </div>
         <div class="p-3.5 border-t border-navy-900/5">
-          <p class="text-xs font-medium text-navy-900 leading-snug">Atendimento integrado com conforto</p>
+          <p class="text-xs font-medium text-navy-900 leading-snug">Estrutura clínica no Parque Campolim</p>
         </div>
       </button>
 
       <button
         type="button"
-        onclick="openLightbox('images/consultorio-cadeira-odontologica.jpg', 'Estrutura odontológica completa no Parque Campolim, Sorocaba/SP')"
+        onclick="openLightbox('images/consultorio-procedimento-navy.jpg', 'Precisão estética com vista panorâmica — Instituto Florêncio')"
         class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
       >
         <div class="relative w-full h-72 overflow-hidden bg-navy-900">
           <img loading="lazy" decoding="async"
-            src="images/consultorio-cadeira-odontologica.jpg"
-            alt="Dr. Matheus Florêncio no consultório odontológico do Instituto Florêncio"
+            src="images/consultorio-procedimento-navy.jpg"
+            alt="Dr. Matheus Florêncio em procedimento estético no consultório"
             class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
           />
         </div>
         <div class="p-3.5 border-t border-navy-900/5">
-          <p class="text-xs font-medium text-navy-900 leading-snug">Estrutura odontológica completa</p>
+          <p class="text-xs font-medium text-navy-900 leading-snug">Precisão estética em cada detalhe</p>
         </div>
       </button>
 
       <button
         type="button"
-        onclick="openLightbox('images/consultorio-ambiente-produtos.jpg', 'Protocolos supervisionados e materiais selecionados — Instituto Florêncio')"
+        onclick="openLightbox('images/consultorio-cirurgia-esteril.jpg', 'Rigor em biossegurança e cirurgia odontológica — Instituto Florêncio')"
         class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
       >
         <div class="relative w-full h-72 overflow-hidden bg-navy-900">
           <img loading="lazy" decoding="async"
-            src="images/consultorio-ambiente-produtos.jpg"
-            alt="Ambiente clínico do Instituto Florêncio equipado para odontologia estética"
+            src="images/consultorio-cirurgia-esteril.jpg"
+            alt="Dr. Matheus Florêncio em procedimento cirúrgico odontológico com paramentação estéril"
             class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
           />
         </div>
         <div class="p-3.5 border-t border-navy-900/5">
-          <p class="text-xs font-medium text-navy-900 leading-snug">Materiais e protocolos selecionados</p>
-        </div>
-      </button>
-
-      <button
-        type="button"
-        onclick="openLightbox('images/dr-matheus-retrato-janela.jpg', 'Dr. Matheus Florêncio — Consultório no Parque Campolim, Sorocaba/SP')"
-        class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
-      >
-        <div class="relative w-full h-72 overflow-hidden bg-navy-900">
-          <img loading="lazy" decoding="async"
-            src="images/dr-matheus-retrato-janela.jpg"
-            alt="Dr. Matheus Florêncio no Instituto Florêncio em Sorocaba"
-            class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
-          />
-        </div>
-        <div class="p-3.5 border-t border-navy-900/5">
-          <p class="text-xs font-medium text-navy-900 leading-snug">Consultório no Parque Campolim</p>
+          <p class="text-xs font-medium text-navy-900 leading-snug">Rigor em biossegurança e cirurgia</p>
         </div>
       </button>
     </div>
@@ -1382,12 +1594,15 @@
 
   <script>
     const MODAL_IMAGES = {
-      hof: "images/resultado-perfiloplastia.jpg",
+      hof: "images/resultado-hof-completo.jpg",
       labial: "images/resultado-labial-1.jpg",
       rinomodelacao: "images/resultado-rinomodelacao.jpg",
       masculina: "images/resultado-rinomodelacao-masculina.jpg",
       botox: "images/atendimento-procedimento-precisao.jpg",
-      clareamento: "images/consultorio-ambiente-produtos.jpg",
+      bioestimulador: "images/consultorio-procedimento-navy.jpg",
+      clareamento: "images/resultado-clareamento-escala.jpg",
+      alinhadores: "images/consultorio-sala-ampla.jpg",
+      odontologia: "images/consultorio-cirurgia-esteril.jpg",
       avaliacao: "images/modal-avaliacao.jpg"
     };
 
@@ -1404,7 +1619,7 @@
         ],
         focus: "Planejamento individualizado conduzido pelo Dr. Matheus Florêncio após diagnóstico anatômico presencial.",
         imageKey: "hof",
-        imageCaption: "Resultado clínico real (Perfiloplastia) — Dr. Matheus Florêncio",
+        imageCaption: "Resultado clínico real (Sustentação Facial & Lábios) — Dr. Matheus Florêncio",
         whatsappText: "Olá, gostaria de saber mais sobre Harmonização Orofacial (HOF) no Instituto Florêncio."
       },
       labial: {
@@ -1467,20 +1682,65 @@
         imageCaption: "Aplicação precisa com planejamento muscular individualizado — Dr. Matheus Florêncio",
         whatsappText: "Olá, gostaria de agendar uma avaliação para Botox no Instituto Florêncio."
       },
+      bioestimulador: {
+        tag: "06 • Firmeza & Colágeno",
+        title: "Bioestimuladores de Colágeno",
+        description: "Aplicação de ativos bioestimuladores que ativam a produção natural de colágeno pelo próprio organismo, tratando flacidez leve a moderada e promovendo firmeza progressiva sem alterar os traços.",
+        benefits: [
+          "Estímulo gradual de colágeno",
+          "Melhora da firmeza e elasticidade",
+          "Sustentação facial natural",
+          "Resultados progressivos e duradouros"
+        ],
+        focus: "Indicação personalizada conforme espessura dérmica e necessidade de sustentação de cada região.",
+        imageKey: "bioestimulador",
+        imageCaption: "Procedimento clínico conduzido pelo Dr. Matheus Florêncio no Parque Campolim",
+        whatsappText: "Olá, gostaria de saber mais sobre Bioestimuladores de Colágeno no Instituto Florêncio."
+      },
       clareamento: {
-        tag: "06 • Odontologia Estética",
+        tag: "07 • Odontologia Estética",
         title: "Clareamento Dental",
         description: "Tratamento odontológico supervisionado para remoção de pigmentações e recuperação da luminosidade natural dos dentes, integrando estética do sorriso à harmonização da face.",
         benefits: [
           "Recuperação da luminosidade natural",
-          "Remoção segura de pigmentações",
+          "Evolução comprovada em escala de cor",
           "Controle prévio de sensibilidade",
           "Integração com a estética facial"
         ],
-        focus: "Avaliação prévia da saúde dental e gengival para protocolo seguro.",
+        focus: "Avaliação prévia da saúde dental e gengival para protocolo seguro e confortável.",
         imageKey: "clareamento",
-        imageCaption: "Protocolos supervisionados em consultório — Instituto Florêncio",
+        imageCaption: "Resultado clínico real (evolução Antes → A1 → B1) — Instituto Florêncio",
         whatsappText: "Olá, gostaria de informações sobre Clareamento Dental no Instituto Florêncio."
+      },
+      alinhadores: {
+        tag: "08 • Ortodontia Estética",
+        title: "Alinhadores Invisíveis (SouSmile)",
+        description: "Alinhamento dentário com placas transparentes, removíveis e planejadas digitalmente, conduzido por profissional credenciado SouSmile para unir função mastigatória e harmonia do sorriso.",
+        benefits: [
+          "Placas discretas e transparentes",
+          "Removível para higiene e alimentação",
+          "Conforto no dia a dia",
+          "Planejamento digital individualizado"
+        ],
+        focus: "Acompanhamento presencial no Parque Campolim com credenciamento oficial SouSmile.",
+        imageKey: "alinhadores",
+        imageCaption: "Consultório equipado para planejamento e acompanhamento odontológico — Instituto Florêncio",
+        whatsappText: "Olá, gostaria de agendar uma avaliação para Alinhadores Invisíveis SouSmile no Instituto Florêncio."
+      },
+      odontologia: {
+        tag: "09 • Odontologia Clínica",
+        title: "Cirurgia & Profilaxia Dental",
+        description: "Cuidado odontológico completo voltado à saúde bucal e prevenção, abrangendo profilaxia (limpeza profissional), diagnóstico clínico e cirurgias orais como extração de sisos com rigor em biossegurança.",
+        benefits: [
+          "Prevenção e saúde gengival",
+          "Biossegurança e ambiente estéril",
+          "Extração planejada de sisos",
+          "Atendimento cuidadoso e humanizado"
+        ],
+        focus: "Base odontológica sólida (CRO/SP 174022) para cuidar da saúde antes e durante qualquer protocolo estético.",
+        imageKey: "odontologia",
+        imageCaption: "Procedimento clínico odontológico com rigor em biossegurança — Instituto Florêncio",
+        whatsappText: "Olá, gostaria de agendar uma consulta de Odontologia Clínica / Profilaxia no Instituto Florêncio."
       },
       avaliacao: {
         tag: "Consulta Diagnóstica",
