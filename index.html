@@ -139,6 +139,17 @@
   </script>
 
   <style>
+
+    /* Miniaturas: foto inteira (object-contain) sobre um fundo desfocado da própria foto */
+    .thumb-fit::before {
+      content: "";
+      position: absolute;
+      inset: -24px;
+      background-image: var(--thumb);
+      background-size: cover;
+      background-position: center;
+      filter: blur(18px) brightness(0.45);
+    }
     body {
       background-color: #FBF9F5;
       color: #0B192C;
@@ -735,11 +746,11 @@
           onclick="openLightbox('images/resultado-labial-1.jpg', 'Preenchimento Labial — Definição de contorno, hidratação e simetria labial.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
-          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+          <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-950" style="--thumb: url('images/resultado-labial-1.jpg')">
             <img loading="lazy" decoding="async"
               src="images/resultado-labial-1.jpg"
               alt="Antes e depois Preenchimento Labial — Instituto Florêncio"
-              class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+              class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
             />
             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
               Ampliar
@@ -759,11 +770,11 @@
           onclick="openLightbox('images/resultado-labial-2.jpg', 'Preenchimento Labial • Naturalidade — Volumização equilibrada, contorno definido e harmonia labial.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
-          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+          <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-950" style="--thumb: url('images/resultado-labial-2.jpg')">
             <img loading="lazy" decoding="async"
               src="images/resultado-labial-2.jpg"
               alt="Antes e depois Preenchimento Labial Naturalidade — Instituto Florêncio"
-              class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+              class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
             />
             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
               Ampliar
@@ -783,11 +794,11 @@
           onclick="openLightbox('images/resultado-mento.jpg', 'Preenchimento de Mento — Projeção do terço inferior e definição do contorno mandibular.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
-          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+          <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-950" style="--thumb: url('images/resultado-mento.jpg')">
             <img loading="lazy" decoding="async"
               src="images/resultado-mento.jpg"
               alt="Antes e depois Preenchimento de Mento — Instituto Florêncio"
-              class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+              class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
             />
             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
               Ampliar
@@ -807,11 +818,11 @@
           onclick="openLightbox('images/resultado-rinomodelacao.jpg', 'Rinomodelação & Lábios — Alinhamento do dorso nasal e equilíbrio labial em perfil.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
-          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+          <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-950" style="--thumb: url('images/resultado-rinomodelacao.jpg')">
             <img loading="lazy" decoding="async"
               src="images/resultado-rinomodelacao.jpg"
               alt="Antes e depois Rinomodelação e Preenchimento Labial — Instituto Florêncio"
-              class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+              class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
             />
             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
               Ampliar
@@ -831,11 +842,11 @@
           onclick="openLightbox('images/resultado-perfiloplastia.jpg', 'Perfiloplastia — Proporção harmônica entre nariz, lábios e mento.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
-          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+          <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-950" style="--thumb: url('images/resultado-perfiloplastia.jpg')">
             <img loading="lazy" decoding="async"
               src="images/resultado-perfiloplastia.jpg"
               alt="Antes e depois Perfiloplastia — Instituto Florêncio"
-              class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+              class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
             />
             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
               Ampliar
@@ -855,11 +866,11 @@
           onclick="openLightbox('images/resultado-rinomodelacao-masculina.jpg', 'Rinomodelação Masculina — Harmonização do perfil nasal e definição facial com naturalidade.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
-          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+          <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-950" style="--thumb: url('images/resultado-rinomodelacao-masculina.jpg')">
             <img loading="lazy" decoding="async"
               src="images/resultado-rinomodelacao-masculina.jpg"
               alt="Antes e depois Rinomodelação Masculina — Instituto Florêncio"
-              class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+              class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
             />
             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
               Ampliar
@@ -879,11 +890,11 @@
           onclick="openLightbox('images/resultado-hof-completo.jpg', 'Sustentação Facial &amp; Lábios — Protocolo combinado de sustentação facial, preenchimento labial e toxina botulínica.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
-          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+          <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-950" style="--thumb: url('images/resultado-hof-completo.jpg')">
             <img loading="lazy" decoding="async"
               src="images/resultado-hof-completo.jpg"
               alt="Antes e depois Sustentação Facial e Preenchimento Labial — Instituto Florêncio"
-              class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+              class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
             />
             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
               Ampliar
@@ -903,11 +914,11 @@
           onclick="openLightbox('images/resultado-clareamento-escala.jpg', 'Clareamento Dental — Evolução comprovada em escala de cor (Antes → A1 → B1) com controle de sensibilidade.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
-          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+          <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-950" style="--thumb: url('images/resultado-clareamento-escala.jpg')">
             <img loading="lazy" decoding="async"
               src="images/resultado-clareamento-escala.jpg"
               alt="Antes e depois Clareamento Dental com escala de cor A1 e B1 — Instituto Florêncio"
-              class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+              class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
             />
             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
               Ampliar
@@ -927,11 +938,11 @@
           onclick="openLightbox('images/resultado-clareamento-antes-depois.jpg', 'Clareamento Dental — Recuperação da luminosidade natural do sorriso sob supervisão clínica.')"
           class="group text-left w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] rounded-2xl overflow-hidden bg-navy-950 border border-champagne-400/25 hover:border-champagne-400/70 transition-all duration-300 flex flex-col cursor-pointer"
         >
-          <div class="relative w-full h-80 overflow-hidden bg-navy-950">
+          <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-950" style="--thumb: url('images/resultado-clareamento-antes-depois.jpg')">
             <img loading="lazy" decoding="async"
               src="images/resultado-clareamento-antes-depois.jpg"
               alt="Antes e depois Clareamento Dental — Instituto Florêncio"
-              class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+              class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
             />
             <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-navy-950/75 text-champagne-200 text-[10px] uppercase tracking-wider border border-champagne-400/30 opacity-0 group-hover:opacity-100 transition-opacity">
               Ampliar
@@ -1023,11 +1034,11 @@
         onclick="openLightbox('images/atendimento-planejamento-facial.jpg', 'Planejamento e marcação facial individualizada — Dr. Matheus Florêncio')"
         class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
       >
-        <div class="relative w-full h-72 overflow-hidden bg-navy-900">
+        <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-900" style="--thumb: url('images/atendimento-planejamento-facial.jpg')">
           <img loading="lazy" decoding="async"
             src="images/atendimento-planejamento-facial.jpg"
             alt="Dr. Matheus Florêncio realizando planejamento e marcação facial"
-            class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+            class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
           />
         </div>
         <div class="p-3.5 border-t border-navy-900/5">
@@ -1040,11 +1051,11 @@
         onclick="openLightbox('images/atendimento-harmonizacao-masculina.jpg', 'Harmonização facial masculina e definição mandibular — Instituto Florêncio')"
         class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
       >
-        <div class="relative w-full h-72 overflow-hidden bg-navy-900">
+        <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-900" style="--thumb: url('images/atendimento-harmonizacao-masculina.jpg')">
           <img loading="lazy" decoding="async"
             src="images/atendimento-harmonizacao-masculina.jpg"
             alt="Dr. Matheus Florêncio avaliando contorno mandibular em paciente masculino"
-            class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+            class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
           />
         </div>
         <div class="p-3.5 border-t border-navy-900/5">
@@ -1057,11 +1068,11 @@
         onclick="openLightbox('images/consultorio-avaliacao-bordo.jpg', 'Escuta ativa na avaliação facial — Dr. Matheus Florêncio')"
         class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
       >
-        <div class="relative w-full h-72 overflow-hidden bg-navy-900">
+        <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-900" style="--thumb: url('images/consultorio-avaliacao-bordo.jpg')">
           <img loading="lazy" decoding="async"
             src="images/consultorio-avaliacao-bordo.jpg"
             alt="Dr. Matheus Florêncio realizando marcação facial individualizada com vista panorâmica"
-            class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+            class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
           />
         </div>
         <div class="p-3.5 border-t border-navy-900/5">
@@ -1074,11 +1085,11 @@
         onclick="openLightbox('images/consultorio-sala-ampla.jpg', 'Estrutura clínica moderna no Parque Campolim, Sorocaba/SP')"
         class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
       >
-        <div class="relative w-full h-72 overflow-hidden bg-navy-900">
+        <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-900" style="--thumb: url('images/consultorio-sala-ampla.jpg')">
           <img loading="lazy" decoding="async"
             src="images/consultorio-sala-ampla.jpg"
             alt="Sala clínica equipada do Instituto Florêncio no Parque Campolim"
-            class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+            class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
           />
         </div>
         <div class="p-3.5 border-t border-navy-900/5">
@@ -1091,11 +1102,11 @@
         onclick="openLightbox('images/consultorio-procedimento-navy.jpg', 'Precisão estética com vista panorâmica — Instituto Florêncio')"
         class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
       >
-        <div class="relative w-full h-72 overflow-hidden bg-navy-900">
+        <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-900" style="--thumb: url('images/consultorio-procedimento-navy.jpg')">
           <img loading="lazy" decoding="async"
             src="images/consultorio-procedimento-navy.jpg"
             alt="Dr. Matheus Florêncio em procedimento estético no consultório"
-            class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+            class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
           />
         </div>
         <div class="p-3.5 border-t border-navy-900/5">
@@ -1108,11 +1119,11 @@
         onclick="openLightbox('images/consultorio-cirurgia-esteril.jpg', 'Rigor em biossegurança e cirurgia odontológica — Instituto Florêncio')"
         class="group text-left rounded-2xl overflow-hidden bg-white border border-navy-900/10 hover:border-champagne-400 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col cursor-pointer"
       >
-        <div class="relative w-full h-72 overflow-hidden bg-navy-900">
+        <div class="thumb-fit relative w-full aspect-[4/5] overflow-hidden bg-navy-900" style="--thumb: url('images/consultorio-cirurgia-esteril.jpg')">
           <img loading="lazy" decoding="async"
             src="images/consultorio-cirurgia-esteril.jpg"
             alt="Dr. Matheus Florêncio em procedimento cirúrgico odontológico com paramentação estéril"
-            class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+            class="relative w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
           />
         </div>
         <div class="p-3.5 border-t border-navy-900/5">
